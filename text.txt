@@ -1,0 +1,139 @@
+Furniture and Interior Design Landing Page
+------------------------  Information Architecture  -----------------
+    - 7 section
+   
+        1- Header & Hero Section 
+        2- Features Section 
+        3- Shop Section 
+        4- Experience Section 
+        5- Materials Section 
+        6- Testimonials Section
+        7- Footer Section
+
+############### 1-  header  Section  ###############
+header
+    - nav
+        - logo (panto)
+        - ul links
+            - Furniture (dropdown list )
+            - Shop
+            - About Us
+            - Contact
+        - action
+    
+    - main or hero
+        - h1:
+            Make your interior more minimalistic & modern
+        - p: 
+            - Turn your room with panto into a lot more minimalist and modern with ease and speed
+        - div.search-bar 
+            - input 
+                Search furniture
+            - button
+
+############### 2- Features Section ###############
+section.features
+    - h2
+        Why Choosing Us
+    - div.features-grid
+        - div.cards
+            - Luxury facilities
+            - The advantage of hiring a workspace with us is that givees you comfortable service and all-around facilities.
+            - More Info
+    - col 3
+        - Affordable Price
+        - You can get a workspace of the highst quality at an affordable price and still enjoy the facilities that are oly here.
+        - More Info
+    - col 4
+        - Many Choices
+        - We provide many unique work space choices so that you can choose the workspace to your liking.
+        - More Info
+
+############### 3- Shop Section ###############
+section.products
+    - h2 Best Selling Product
+    - div.filter-tabs
+        - Chair
+        - Beds
+        - Sofa
+        - Lamp
+    - div.product
+        - div.col
+            -h6 Chair
+            -h3 Sakarias Armchair
+            -  ★
+            - div.priceBox
+                - span 392
+                - button +
+        - div.col
+            -h6 Chair
+            -h3 Baltsar Chair
+            -  ★
+            - div.priceBox
+                - span 299
+                - button +
+        - div.col
+            -h6 Chair
+            -h3 Anjay Chair
+            -  ★
+            - div.priceBox
+                - span 519
+                - button +
+        - div.col
+            -h6 Chair
+            -h3 Nyantuy Chair
+            -  ★
+            - div.priceBox
+                - span 921
+                - button +
+    - ← →    
+    -   
+    <a href="">View All
+        <svg width="39" height="13" viewBox="0 0 39 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        </svg>
+    </a>        
+
+############### 4- Experience / About us Section ###############    
+    - h3
+        - experiences
+    - h2
+        - we provide you the best experience
+    - p
+        - You don’t have to worry about the result because all of these interiors are made by people who are professionals in their fields with an elegant and lucurious style and with premium quality materials
+    - a 
+        - More Info
+    
+###############  5- Materials Section  ###############    
+###############  6- Testimonials Section  ###############    
+###############  7- Footer Section  ###############    
+
+
+------------------------  Technical Plan -----------------
+1- Design
+    - color
+        1- dark basic color
+            --color-primary-dark: #1E232A;   
+            --color-text-dark: #1E1E1E;      
+
+        2- (Accent Colors)
+            --color-accent: #E58E26;        
+            --color-accent-hover: #CC7A1E;  
+        
+        3- light background 
+            --color-bg-white: #FFFFFF;       
+            --color-bg-light: #FAFAFA;       
+            --color-footer-bg: #F7F7F7;      
+    
+        4- sub text 
+            --color-text-muted: #666666;    
+        
+        5-  border
+            --color-border: #E5E5E5;         
+
+
+    - Typography fonts
+        - font family : Gilroy
+        - font wight
+            - heading (ExtraBold / bold) 800 / 700
+            - text (Light / Regular) 300 / 400
+
